@@ -1,4 +1,11 @@
-## Hi there 👋
+##  ¡Hola! 👋 Soy Alejo Romani
+
+Soy estudiante avanzado de **Ingeniería Mecánica** orientado al **Análisis de Datos**, enfocado en transformar datos crudos en información clara para la toma de decisiones.
+
+- 🔍 **Qué hago:** Extracción y modelado de datos relacionales, limpieza exploratoria y diseño de dashboards interactivos orientados a métricas de negocio.
+- 🛠️ **Stack principal:** SQL (MySQL / SQLite) • Python (Pandas, NumPy, Matplotlib) • Power BI • Excel
+- 📫 **Contacto:** [romanialejo9@gmail.com](mailto:romanialejo9@gmail.com) | [LinkedIn](TU_LINK_DE_LINKEDIN)
+
 
 <!--
 **romanialejo/romanialejo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
