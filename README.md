@@ -4,7 +4,7 @@ Soy estudiante avanzado de **Ingeniería Mecánica** orientado al **Análisis de
 
 - 🔍 **Qué hago:** Extracción y modelado de datos relacionales, limpieza exploratoria y diseño de dashboards interactivos orientados a métricas de negocio.
 - 🛠️ **Stack principal:** SQL (MySQL / SQLite) • Python (Pandas, NumPy, Matplotlib) • Power BI • Excel
-- 📫 **Contacto:** [romanialejo9@gmail.com](mailto:romanialejo9@gmail.com) | [LinkedIn](TU_LINK_DE_LINKEDIN)
+- 📫 **Contacto:** [romanialejo9@gmail.com](mailto:romanialejo9@gmail.com) |
 
 
 <!--
